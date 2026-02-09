@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transitions & Hover Effects</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        /* BUTTON TRANSITION */
+        .btn {
+            padding: 12px 25px;
+            background-color: steelblue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease,
+                        transform 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: seagreen;
+            transform: scale(1.1);
+        }
+
+        /* CARD TRANSITION */
+        .card {
+            width: 250px;
+            padding: 20px;
+            margin-top: 30px;
+            border: 1px solid #ccc;
+            transition: box-shadow 0.3s ease,
+                        transform 0.3s ease;
+        }
+
+        .card:hover {
+            box-shadow: 5px 5px 15px gray;
+            transform: translateY(-5px);
+        }
+
+        /* LINK HOVER EFFECT */
+        .link {
+            display: inline-block;
+            margin-top: 20px;
+            color: darkblue;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .link:hover {
+            color: crimson;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Transitions & Hover Effects</h1>
+
+    <button class="btn">
+        Hover Button
+    </button>
+
+    <div class="card">
+        <h3>Hover Card</h3>
+        <p>Move mouse over this card.</p>
+    </div>
+
+    <a href="#" class="link">
+        Hover Link
+    </a>
+
+</body>
+</html>

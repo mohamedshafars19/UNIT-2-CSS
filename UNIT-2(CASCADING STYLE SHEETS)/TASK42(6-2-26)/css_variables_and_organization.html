@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Variables & Organization</title>
+
+    <style>
+        /* ==============================
+           CSS VARIABLES (GLOBAL SCOPE)
+           ============================== */
+        :root {
+            --primary-color: #1976d2;
+            --secondary-color: #4caf50;
+            --text-color: #ffffff;
+            --box-padding: 15px;
+            --border-radius: 10px;
+        }
+
+        /* ==============================
+           BASE / COMMON STYLES
+           ============================== */
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            color: var(--primary-color);
+        }
+
+        /* ==============================
+           REUSABLE COMPONENT STYLES
+           ============================== */
+        .box {
+            padding: var(--box-padding);
+            color: var(--text-color);
+            border-radius: var(--border-radius);
+            margin-bottom: 15px;
+        }
+
+        .primary {
+            background-color: var(--primary-color);
+        }
+
+        .secondary {
+            background-color: var(--secondary-color);
+        }
+
+        /* ==============================
+           BUTTON USING VARIABLES
+           ============================== */
+        .btn {
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            border: none;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Variables & Organization</h1>
+
+    <div class="box primary">
+        This box uses PRIMARY color variable
+    </div>
+
+    <div class="box secondary">
+        This box uses SECONDARY color variable
+    </div>
+
+    <button class="btn">
+        Reusable Button
+    </button>
+
+</body>
+</html>

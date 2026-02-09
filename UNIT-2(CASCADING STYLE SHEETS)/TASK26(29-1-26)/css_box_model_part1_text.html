@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Box Model - Part 1</title>
+
+    <style>
+        /* IMPORTING GOOGLE FONT */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* TEXT SHADOW */
+        .text-shadow {
+            font-size: 24px;
+            text-shadow: 2px 2px 4px gray;
+        }
+
+        /* LINE HEIGHT */
+        .line-height {
+            line-height: 1.8;
+        }
+
+        /* LETTER SPACING */
+        .letter-spacing {
+            letter-spacing: 2px;
+        }
+
+        /* COMBINED TEXT EFFECT */
+        .combined-text {
+            font-size: 18px;
+            text-shadow: 1px 1px 2px black;
+            line-height: 1.6;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Box Model – Part 1</h1>
+
+    <p class="text-shadow">
+        This text uses text shadow
+    </p>
+
+    <p class="line-height">
+        This paragraph demonstrates line height.
+        Line height controls the vertical spacing
+        between lines of text.
+    </p>
+
+    <p class="letter-spacing">
+        This text uses letter spacing
+    </p>
+
+    <p class="combined-text">
+        This text uses text shadow, line height,
+        letter spacing, and Google Font together.
+    </p>
+
+</body>
+</html>

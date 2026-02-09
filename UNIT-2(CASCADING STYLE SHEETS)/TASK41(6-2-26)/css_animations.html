@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animations</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        /* BASIC BOX */
+        .box {
+            width: 120px;
+            height: 120px;
+            background-color: steelblue;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        /* 1. SIMPLE COLOR ANIMATION */
+        @keyframes colorChange {
+            from {
+                background-color: steelblue;
+            }
+            to {
+                background-color: tomato;
+            }
+        }
+
+        .color-animate {
+            animation: colorChange 2s infinite alternate;
+        }
+
+        /* 2. MOVE ANIMATION */
+        @keyframes moveBox {
+            0% {
+                transform: translateX(0);
+            }
+            50% {
+                transform: translateX(150px);
+            }
+            100% {
+                transform: translateX(0);
+            }
+        }
+
+        .move-animate {
+            animation: moveBox 3s infinite;
+        }
+
+        /* 3. SCALE ANIMATION */
+        @keyframes scaleBox {
+            0% {
+                transform: scale(1);
+            }
+            100% {
+                transform: scale(1.3);
+            }
+        }
+
+        .scale-animate {
+            animation: scaleBox 2s infinite alternate;
+        }
+
+        /* 4. ROTATE ANIMATION */
+        @keyframes rotateBox {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .rotate-animate {
+            animation: rotateBox 4s linear infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Animations</h1>
+
+    <h2>Color Animation</h2>
+    <div class="box color-animate">
+        Color
+    </div>
+
+    <h2>Move Animation</h2>
+    <div class="box move-animate">
+        Move
+    </div>
+
+    <h2>Scale Animation</h2>
+    <div class="box scale-animate">
+        Scale
+    </div>
+
+    <h2>Rotate Animation</h2>
+    <div class="box rotate-animate">
+        Rotate
+    </div>
+
+</body>
+</html>

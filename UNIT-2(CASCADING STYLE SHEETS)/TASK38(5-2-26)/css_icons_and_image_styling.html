@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Icons & Image Styling</title>
+
+    <!-- FAVICON (quick recap) -->
+    <link rel="icon" href="favicon.png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        /* RESPONSIVE IMAGE */
+        .responsive-img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #333;
+        }
+
+        /* SVG ICON STYLING */
+        .icon {
+            width: 40px;
+            height: 40px;
+            fill: steelblue;
+            vertical-align: middle;
+        }
+
+        .icon-text {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Icons & Image Styling</h1>
+
+    <!-- SVG ICON -->
+    <p class="icon-text">
+        <svg class="icon" viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5zm0 7L2 14l10 5 10-5-10-5z"/>
+        </svg>
+        SVG Icon Example
+    </p>
+
+    <!-- RESPONSIVE IMAGE -->
+    <h2>Responsive Image</h2>
+    <img 
+        src="https://via.placeholder.com/600x300" 
+        alt="Sample Image"
+        class="responsive-img">
+
+    <p>
+        The image resizes automatically based on screen size.
+    </p>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Advanced Selectors</title>
+
+    <style>
+        /* UNIVERSAL SELECTOR */
+        * {
+            font-family: Arial, sans-serif;
+        }
+
+        /* ATTRIBUTE SELECTOR */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 5px;
+        }
+
+        input[type="email"] {
+            border: 2px solid green;
+            padding: 5px;
+        }
+
+        /* DESCENDANT COMBINATOR (space) */
+        div p {
+            color: purple;
+        }
+
+        /* CHILD COMBINATOR (>) */
+        ul > li {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Advanced Selectors</h1>
+
+    <!-- Attribute Selector -->
+    <h2>Attribute Selector</h2>
+    <input type="text" placeholder="Text input">
+    <br><br>
+    <input type="email" placeholder="Email input">
+
+    <!-- Descendant Combinator -->
+    <h2>Descendant Selector</h2>
+    <div>
+        <p>This paragraph is inside a div (styled)</p>
+        <section>
+            <p>This paragraph is also inside div (styled)</p>
+        </section>
+    </div>
+
+    <p>This paragraph is outside div (not styled)</p>
+
+    <!-- Child Combinator -->
+    <h2>Child Selector</h2>
+    <ul>
+        <li>Direct child list item</li>
+        <li>Direct child list item</li>
+        <ol>
+            <li>Nested list item (not styled)</li>
+        </ol>
+    </ul>
+
+</body>
+</html>

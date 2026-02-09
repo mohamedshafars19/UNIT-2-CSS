@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Flexbox - Part 2</title>
+
+    <style>
+        /* FLEX CONTAINER */
+        .flex-container {
+            display: flex;
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 20px;
+            height: 150px;
+        }
+
+        /* FLEX ITEMS */
+        .item {
+            background-color: teal;
+            color: white;
+            padding: 15px;
+            width: 80px;
+            text-align: center;
+        }
+
+        /* ALIGN-ITEMS */
+        .align-center {
+            align-items: center;
+        }
+
+        .align-start {
+            align-items: flex-start;
+        }
+
+        /* FLEX-WRAP */
+        .wrap {
+            flex-wrap: wrap;
+        }
+
+        /* GAP */
+        .gap {
+            gap: 15px;
+        }
+
+        /* ORDER */
+        .order-1 {
+            order: 2;
+            background-color: orange;
+        }
+
+        .order-2 {
+            order: 1;
+            background-color: purple;
+        }
+
+        .order-3 {
+            order: 3;
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Flexbox – Part 2</h1>
+
+    <h2>Align Items: Center</h2>
+    <div class="flex-container align-center">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+    <h2>Flex Wrap with Gap</h2>
+    <div class="flex-container wrap gap">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+    </div>
+
+    <h2>Order Property</h2>
+    <div class="flex-container align-start">
+        <div class="item order-1">Item 1</div>
+        <div class="item order-2">Item 2</div>
+        <div class="item order-3">Item 3</div>
+    </div>
+
+</body>
+</html>

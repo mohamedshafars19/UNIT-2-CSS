@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Background & Typography Basics</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* BACKGROUND IMAGE */
+        .bg-image {
+            background-image: url("https://via.placeholder.com/150");
+            height: 150px;
+            padding: 10px;
+            color: black;
+        }
+
+        /* BACKGROUND REPEAT */
+        .bg-repeat {
+            background-image: url("https://via.placeholder.com/50");
+            background-repeat: repeat;
+            height: 150px;
+            padding: 10px;
+        }
+
+        /* BACKGROUND NO-REPEAT */
+        .bg-no-repeat {
+            background-image: url("https://via.placeholder.com/150");
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 150px;
+            padding: 10px;
+        }
+
+        /* BACKGROUND ATTACHMENT */
+        .bg-attachment {
+            background-image: url("https://via.placeholder.com/600");
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 200px;
+            color: white;
+            padding: 10px;
+        }
+
+        /* BACKGROUND GRADIENT */
+        .bg-gradient {
+            background: linear-gradient(to right, red, yellow);
+            height: 150px;
+            padding: 10px;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Background & Typography Basics</h1>
+
+    <div class="bg-image">
+        Background Image Example
+    </div>
+
+    <br>
+
+    <div class="bg-repeat">
+        Background Repeat Example
+    </div>
+
+    <br>
+
+    <div class="bg-no-repeat">
+        Background No-Repeat Example
+    </div>
+
+    <br>
+
+    <div class="bg-attachment">
+        Background Attachment Fixed
+    </div>
+
+    <br>
+
+    <div class="bg-gradient">
+        Background Gradient Example
+    </div>
+
+</body>
+</html>

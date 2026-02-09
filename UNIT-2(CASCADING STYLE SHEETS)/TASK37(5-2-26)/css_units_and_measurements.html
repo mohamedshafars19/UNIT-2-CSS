@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Units & Measurements</title>
+
+    <style>
+        /* BASE FONT SIZE FOR rem */
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .container {
+            padding: 16px;
+        }
+
+        /* px */
+        .px {
+            font-size: 16px;
+            background-color: #e3f2fd;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        /* % (relative to parent) */
+        .percent-parent {
+            width: 100%;
+            background-color: #f1f8e9;
+            padding: 10px;
+        }
+
+        .percent-child {
+            width: 50%;
+            background-color: #c5e1a5;
+            padding: 10px;
+        }
+
+        /* em (relative to parent font-size) */
+        .em-parent {
+            font-size: 20px;
+            background-color: #fff3e0;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .em-child {
+            font-size: 1.5em;
+        }
+
+        /* rem (relative to root font-size) */
+        .rem {
+            font-size: 1.25rem;
+            background-color: #ede7f6;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        /* vw & vh (viewport units) */
+        .viewport {
+            width: 50vw;
+            height: 20vh;
+            background-color: #fce4ec;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        /* calc() */
+        .calc {
+            width: calc(100% - 40px);
+            background-color: #e0f7fa;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align:center;">CSS Units & Measurements</h1>
+
+    <div class="container">
+
+        <div class="px">
+            Font size using px (16px)
+        </div>
+
+        <div class="percent-parent">
+            Parent (100%)
+            <div class="percent-child">
+                Child width: 50%
+            </div>
+        </div>
+
+        <br>
+
+        <div class="em-parent">
+            Parent font-size: 20px
+            <div class="em-child">
+                Child font-size: 1.5em
+            </div>
+        </div>
+
+        <div class="rem">
+            Font size using rem (1.25rem)
+        </div>
+
+        <div class="viewport">
+            Box using vw (50vw) and vh (20vh)
+        </div>
+
+        <div class="calc">
+            Width using calc(100% - 40px)
+        </div>
+
+    </div>
+
+</body>
+</html>

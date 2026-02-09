@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Grid - Part 2</title>
+
+    <style>
+        /* GRID WITH TEMPLATE AREAS */
+        .layout {
+            display: grid;
+            grid-template-areas:
+                "header header"
+                "sidebar content"
+                "footer footer";
+            grid-template-columns: 1fr 3fr;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #4caf50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color: #2196f3;
+            color: white;
+            padding: 15px;
+        }
+
+        .content {
+            grid-area: content;
+            background-color: #ff9800;
+            color: white;
+            padding: 15px;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: #9c27b0;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* AUTO-FIT / AUTO-FILL GRID */
+        .auto-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            padding: 15px;
+            margin-top: 30px;
+            border: 2px solid black;
+        }
+
+        .auto-item {
+            background-color: steelblue;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Grid – Part 2</h1>
+
+    <!-- GRID TEMPLATE AREAS -->
+    <div class="layout">
+        <div class="header">Header</div>
+        <div class="sidebar">Sidebar</div>
+        <div class="content">Main Content</div>
+        <div class="footer">Footer</div>
+    </div>
+
+    <!-- AUTO-FIT / AUTO-FILL -->
+    <h2>Auto-fit / Auto-fill Grid</h2>
+
+    <div class="auto-grid">
+        <div class="auto-item">Item 1</div>
+        <div class="auto-item">Item 2</div>
+        <div class="auto-item">Item 3</div>
+        <div class="auto-item">Item 4</div>
+        <div class="auto-item">Item 5</div>
+    </div>
+
+</body>
+</html>

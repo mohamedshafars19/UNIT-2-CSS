@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Flexbox - Part 1</title>
+
+    <style>
+        /* FLEX CONTAINER */
+        .flex-container {
+            display: flex;
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* FLEX ITEMS */
+        .item {
+            background-color: steelblue;
+            color: white;
+            padding: 15px;
+            margin: 5px;
+            width: 80px;
+            text-align: center;
+        }
+
+        /* FLEX DIRECTION: ROW */
+        .row {
+            flex-direction: row;
+        }
+
+        /* FLEX DIRECTION: COLUMN */
+        .column {
+            flex-direction: column;
+        }
+
+        /* JUSTIFY CONTENT */
+        .justify-center {
+            justify-content: center;
+        }
+
+        .justify-space {
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Flexbox – Part 1</h1>
+
+    <h2>Flex Direction: Row (default)</h2>
+    <div class="flex-container row">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+    </div>
+
+    <h2>Flex Direction: Column</h2>
+    <div class="flex-container column">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+    <h2>Justify Content: Center</h2>
+    <div class="flex-container row justify-center">
+        <div class="item">X</div>
+        <div class="item">Y</div>
+        <div class="item">Z</div>
+    </div>
+
+    <h2>Justify Content: Space Between</h2>
+    <div class="flex-container row justify-space">
+        <div class="item">I</div>
+        <div class="item">II</div>
+        <div class="item">III</div>
+    </div>
+
+</body>
+</html>
